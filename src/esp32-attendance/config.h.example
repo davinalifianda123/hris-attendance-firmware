@@ -1,0 +1,28 @@
+#pragma once
+
+// ==========================================
+// KONFIGURASI JARINGAN WI-FI
+// ==========================================
+#define WIFI_SSID "YOUR_WIFI_SSID"
+#define WIFI_PASSWORD "YOUR_WIFI_PASSWORD"
+
+// ==========================================
+// KONFIGURASI SERVER HRIS
+// ==========================================
+#define SERVER_URL "https://your-domain.com/api/v1/attendances/tap"
+#define DEVICE_CODE "device-tng-01"
+#define DEVICE_SECRET "your_device_secret_here"
+
+// ==========================================
+// KONFIGURASI OTA (OVER-THE-AIR) UPDATE
+// ==========================================
+#define OTA_HOSTNAME "esp32-absen-tng"
+#define OTA_PASSWORD "admin123"
+
+// ==========================================
+// JAM OPERASIONAL ALAT (DEEP SLEEP DI LUAR JAM INI)
+// ==========================================
+#define ACTIVE_START_HOUR 7
+#define ACTIVE_START_MIN 0
+#define ACTIVE_END_HOUR 19
+#define ACTIVE_END_MIN 0

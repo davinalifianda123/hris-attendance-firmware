@@ -1,0 +1,18 @@
+# Credentials & Secrets (JANGAN DI-COMMIT)
+config.h
+src/esp32-attendance/config.h
+
+# Arduino / PlatformIO Build Artifacts
+build/
+.pio/
+*.bin
+*.hex
+*.elf
+*.o
+*.d
+
+# OS / Editor files
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
